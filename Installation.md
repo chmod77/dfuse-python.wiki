@@ -62,7 +62,7 @@ You can install it in the following way:
       - websockets [required: >=8.0.2, installed: 8.0.2]
 
 
-    $ (df) echo "API_KEY = server_b545f3412e40f788b624c26d1b45db84" > .env
+    $ (df) echo "API_KEY = server_b545f3412e40f788b624c78jsf9se6" > .env
 
     $ (df) echo "BASE_URL = https://mainnet.eos.dfuse.io" > .env
 
