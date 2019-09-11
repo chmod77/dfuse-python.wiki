@@ -80,21 +80,46 @@ You can install it in the following way:
 
       Python 3.7.3 (default, May 11 2019, 18:02:18) 
       Type 'copyright', 'credits' or 'license' for more information
-      IPython 7.8.0 -- An enhanced Interactive Python. Type '?' for help.
+      IPython 7.8.0 -- An enhanced Interactive Python. Type '?' for help.                                                                                                                                                   
 
-      In [1]: import dfuse                                                                                                                                                    
+      In [1]: from dfuse import Dfuse                                                                                                                                         
 
-      In [2]: from dfuse import Dfuse                                                                                                                                         
+      In [2]: dfuse_ = Dfuse()
 
-      In [3]: d = Dfuse()                                                                                  
+      In [3]: obj = dfuse_.get_transaction_lifecycle(id='1d5f57e9392d045ef4d1d19e6976803f06741e11089855b94efcdb42a1a41253') 
+       ...:                                                                                                                                                                 
 
+      In [4]: obj                                                                                                                                                             
+     
+      Out[4]: <dfuse.models.TransactionLifecycle at 0x7f4af234f630>
 
+      In [5]: obj.cancelation_irreversible                                                                                                                                    
+      Out[5]: False
 
-    
-
-
-
-
-
-
+      In [6]: obj.data                                                                                                                                                        
+      Out[6]: 
+      {'id': '1d5f57e9392d045ef4d1d19e6976803f06741e11089855b94efcdb42a1a41253',
+       'transaction_status': 'executed',
+       'transaction': <dfuse.models.Transaction at 0x7f4af234f2e8>,
+       'execution_trace': <dfuse.models.TransactionTrace at 0x7f4af234f6a0>,
+       'execution_block_header': {'timestamp': '2019-04-16T14:35:41.5',
+       'producer': 'bitfinexeos1',
+       'confirmed': 0,
+       'previous': '032cfeccf3b57dd793d3ff831adb381225fa7c2b4a998a3c16502c2774581e36',
+       'transaction_mroot': 'a4317c9ce3c3925fac8bda2463a06d5b5876b37ea4b0b2af36bb42d028910a66',
+       'action_mroot': '16187708fc3827f31d2fbe8ecf6c1877e2b5f0050e63f025edd01eeff4dec82f',
+       'schedule_version': 773,
+       'new_producers': None,
+       'header_extensions': []},
+       'creation_tree': [],
+       'dtrxops': None,
+       'ramops': None,
+       'tableops': None,
+       'pub_keys': ['EOS8b3K9r6mLDykeL7GzGJCFt9Z5SRSHSXFT77yHz8e3z7en1tFwG'],
+       'created_by': None,
+       'canceled_by': None,
+       'execution_irreversible': True,
+       'creation_irreversible': True,
+       'cancelation_irreversible': False,
+       'data': {...}}
 ```
